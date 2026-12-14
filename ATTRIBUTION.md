@@ -2,11 +2,13 @@
 # Byte Swarm — attribution and third-party notices
 
 Game development: Commander Beef / CommanderBeef.
-Byte Swarm project code is licensed under the **GNU General Public License,
-version 3 only (GPL-3.0-only)**. Copyright (c) 2026 CommanderBeef.
+Byte Swarm project code is licensed under the **GNU Affero General Public
+License, version 3 or (at your option) any later version (AGPL-3.0-or-later)**.
+Copyright (c) 2026 CommanderBeef.
 You may modify and redistribute it, including commercially, under those terms.
-Distributed covered derivatives must remain GPLv3, with corresponding source
-provided as required by the license. See [LICENSE](LICENSE) for the full terms.
+Covered derivatives must remain AGPL, and anyone who lets players use a
+modified version over a network must offer them its corresponding source.
+See [LICENSE](LICENSE) for the full terms.
 The software is provided without warranty.
 
 This license change applies going forward. Copies previously released under MIT
@@ -61,12 +63,16 @@ individual source-file downloads. Keep these notices with redistributed copies o
 
 Byte Swarm 0.9.252 uses selected normal-tree and burning-tree graphics
 from the original Dink Smallwood game data distributed with RTDink by
-Seth A. Robinson / RTsoft.
+Seth A. Robinson / RTsoft (<https://www.rtsoft.com>).
 
-The original FastFile source archives and accompanying license are retained at:
-
-`SOURCE-ASSETS/dink-trees/`
-
-A deployed copy of the license is provided at:
-
-`public/attribution/RTDINK-LICENSE.md`
+- Files: `assets/runtime-resolved/dink/normal-01.bmp` to `normal-14.bmp` and
+  `burning-01.bmp` to `burning-16.bmp`, unmodified.
+- License: the original Dink Smallwood game data was released by Seth A.
+  Robinson under a zlib-style license and may be freely redistributed. These
+  graphics stay under that license; the project's AGPL does not replace it.
+- No Dink Smallwood music or sound effects are used.
+- Byte Swarm adaptation at runtime: color-key transparency, placement on
+  world-tree points, wind sway and fire animation.
+- Full license: [attribution/RTDINK-LICENSE.md](attribution/RTDINK-LICENSE.md).
+- "Dink Smallwood" is a name of Robinson Technologies Corporation; Byte Swarm
+  is not affiliated with or endorsed by RTsoft.
