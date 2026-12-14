@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Byte Swarm
+GenericName=Survivors-like action game
+Comment=Survive 20 stages of enemy swarms, offline
+Exec=byteswarm %U
+Icon=byteswarm
+Terminal=false
+Categories=Game;ActionGame;
+Keywords=survivors;bullet heaven;roguelite;arcade;
+StartupWMClass=byteswarm
+PrefersNonDefaultGPU=true

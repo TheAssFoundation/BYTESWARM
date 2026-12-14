@@ -1,0 +1,19 @@
+{
+  "name": "byteswarm",
+  "productName": "Byte Swarm",
+  "version": "0.9.251",
+  "description": "Byte Swarm desktop app: the browser game in an offline Electron window",
+  "homepage": "https://byteswarm.net",
+  "repository": "github:TheAssFoundation/BYTESWARM",
+  "author": "CommanderBeef",
+  "license": "AGPL-3.0-or-later",
+  "private": true,
+  "main": "main.js",
+  "desktopName": "byteswarm.desktop",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^45.7.0"
+  }
+}
