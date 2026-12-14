@@ -79,6 +79,16 @@ The official playable version is hosted independently at:
 
 **https://byteswarm.net**
 
+## Desktop app (offline)
+
+The `electron/` folder wraps the game in a small Electron window that runs fully offline: it loads the game files from disk, makes no network requests and keeps saves in `~/.config/byteswarm`. Cloud save and the bug report board need the website, so they are off in the desktop app.
+
+- **Arch Linux (AUR):** `yay -S byteswarm` (or any AUR helper). It runs on the system `electron` package.
+- **From this repository:** `cd electron && npm install && npm start`.
+- **Fullscreen:** F11 or Alt+Enter. Start with `byteswarm --fullscreen` or `--windowed` to override the remembered setting.
+
+AUR packaging lives in `packaging/aur`; `scripts/aur-publish.sh` publishes a tagged release.
+
 ## Bug reports and feedback
 
 Found a bug? Have a gameplay suggestion? Discovered a completely broken weapon combination?
