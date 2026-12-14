@@ -84,10 +84,11 @@ The official playable version is hosted independently at:
 The `electron/` folder wraps the game in a small Electron window that runs fully offline: it loads the game files from disk, makes no network requests and keeps saves in `~/.config/byteswarm`. Cloud save and the bug report board need the website, so they are off in the desktop app.
 
 - **Arch Linux (AUR):** `yay -S byteswarm` (or any AUR helper). It runs on the system `electron` package.
+- **Flatpak:** `packaging/flatpak` holds the Flatpak manifest (app id `io.github.TheAssFoundation.Byteswarm`) for Flathub. To build it yourself: `flatpak-builder --user --install --install-deps-from=flathub --force-clean build-dir packaging/flatpak/io.github.TheAssFoundation.Byteswarm.yml`. Saves are in `~/.var/app/io.github.TheAssFoundation.Byteswarm/config/byteswarm`.
 - **From this repository:** `cd electron && npm install && npm start`.
 - **Fullscreen:** F11 or Alt+Enter. Start with `byteswarm --fullscreen` or `--windowed` to override the remembered setting.
 
-AUR packaging lives in `packaging/aur`; `scripts/aur-publish.sh` publishes a tagged release.
+AUR packaging lives in `packaging/aur`; `scripts/aur-publish.sh` publishes a tagged release. `scripts/flathub-manifest.sh` writes the Flathub manifest for a tagged release.
 
 ## Bug reports and feedback
 

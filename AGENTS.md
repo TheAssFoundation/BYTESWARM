@@ -16,8 +16,9 @@ Byte Swarm is a survivors-like browser game: plain JavaScript, HTML and a custom
 - `about/`, `source/`, `forum/`, `privacy.html`: side pages the game opens. The forum needs the online server (`forum/config.js`).
 - `sw.js` and `offline-manifest.json`: the website's offline service worker and its cache list.
 - `electron/`: the desktop shell (`main.js`, `package.json`, `icon.png`).
-- `packaging/`: Linux launcher (`byteswarm.sh`), desktop entry, and `aur/` (PKGBUILD and .SRCINFO).
+- `packaging/`: Linux launcher (`byteswarm.sh`), desktop entry, `aur/` (PKGBUILD and .SRCINFO) and `flatpak/` (Flatpak manifest, its own launcher, desktop entry, AppStream metainfo and store screenshots).
 - `scripts/aur-publish.sh`: publishes `packaging/aur` to the AUR.
+- `scripts/flathub-manifest.sh`: writes the Flathub copy of the Flatpak manifest for a release tag.
 - `PLAY BYTE SWARM.bat` and `offline-launcher.ps1`: the Windows offline launcher, which runs a local web server.
 
 ## Running it
@@ -41,6 +42,9 @@ When releasing, change all of these together:
 2. `version` in `electron/package.json`.
 3. `pkgver` in `packaging/aur/PKGBUILD` (and reset `pkgrel=1`).
 4. `BS_SW_VERSION` in `sw.js` and `version` in `offline-manifest.json`, but only if the website's offline cache should refresh.
+5. A new `<release>` entry (version and date) at the top of `<releases>` in `packaging/flatpak/io.github.TheAssFoundation.Byteswarm.metainfo.xml`.
+
+The Electron version for the Flatpak is pinned in its manifest (both download URLs and their `sha256`, taken from `checksums.json` in the `electron` npm package of that version). Keep it on the same major version as `electron/package.json`.
 
 If only the packaging changes and the game doesn't, bump `pkgrel` instead of `pkgver`.
 
@@ -56,3 +60,12 @@ The package is `byteswarm`, maintained as TheAssFoundation. Its source is GitHub
 To test locally before publishing, run `makepkg -si` in `packaging/aur` (this needs the tag to exist), then `byteswarm`.
 
 Publishing to the AUR is public and uses the maintainer's key. Agents should prepare everything and leave the push to the maintainer unless told otherwise.
+
+## Flatpak and Flathub
+
+The app id is `io.github.TheAssFoundation.Byteswarm`. Everything is in `packaging/flatpak`. The manifest uses the Electron BaseApp and the official Electron release build, runs Electron through `zypak-wrapper`, and puts the shell and game in `/app/electron/resources/app` (same file set as the AUR package). It has no network permission, on purpose.
+
+- **Local build** (needs `flatpak-builder` and the Flathub remote): `flatpak-builder --user --install --install-deps-from=flathub --force-clean build-dir packaging/flatpak/io.github.TheAssFoundation.Byteswarm.yml`, then `flatpak run io.github.TheAssFoundation.Byteswarm`. The manifest in the repo builds from the checkout.
+- **Release on Flathub:** Flathub builds from a tag, and the metainfo, desktop entry and screenshots must be in that tag. After merging, create the tag on `main`, then run `scripts/flathub-manifest.sh <tag> <flathub checkout>` to write the Flathub manifest (it swaps the checkout source for the tag archive and its checksum) and open a PR on the app's Flathub repository with it.
+- Screenshots in the metainfo are loaded from `main` on GitHub (`packaging/flatpak/screenshots/`). Flathub copies them when it builds, so a renamed file needs a metainfo change too.
+- Submitting to Flathub, and every push to the Flathub repository, is public and done by the maintainer. Agents prepare the files and leave the submission to the maintainer unless told otherwise.
