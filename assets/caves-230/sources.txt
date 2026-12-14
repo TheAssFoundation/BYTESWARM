@@ -1,0 +1,11 @@
+dungeon/statues/statue_cat.png
+dungeon/floor/limestone_0.png
+dungeon/floor/moss_0.png
+dungeon/floor/crystal_floor_0.png
+dungeon/water/shoals_shallow_water_0.png
+dungeon/floor/green_bones_1.png
+monster/fungi_plants/wandering_mushroom_new.png
+item/misc/misc_crystal_new.png
+player/hand_right/misc/stone.png
+player/hand_right/misc/skull.png
+Crawl tiles: CC0. Water tile masked to a puddle; whole 32px source cells otherwise unchanged.

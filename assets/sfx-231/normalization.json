@@ -1,0 +1,261 @@
+[
+  {
+    "key": "bossJingle",
+    "source": "the one sound effects pack to rule them all 8 bit\\The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala\\General Sounds\\Fanfares\\sfx_sounds_fanfare1.wav",
+    "gainDb": -6.81,
+    "activeRmsDb": -22.0,
+    "peakDb": -14.54
+  },
+  {
+    "key": "chestOpen",
+    "source": "the one sound effects pack to rule them all 8 bit\\The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala\\General Sounds\\Positive Sounds\\sfx_sounds_powerup1.wav",
+    "gainDb": -14.66,
+    "activeRmsDb": -22.0,
+    "peakDb": -20.66
+  },
+  {
+    "key": "coin",
+    "source": "the one sound effects pack to rule them all 8 bit\\The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala\\General Sounds\\Coins\\sfx_coin_single1.wav",
+    "gainDb": -7.62,
+    "activeRmsDb": -22.0,
+    "peakDb": -13.62
+  },
+  {
+    "key": "evolution",
+    "source": "the one sound effects pack to rule them all 8 bit\\The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala\\General Sounds\\Positive Sounds\\sfx_sounds_powerup3.wav",
+    "gainDb": -11.4,
+    "activeRmsDb": -22.0,
+    "peakDb": -17.4
+  },
+  {
+    "key": "explosion2",
+    "source": "the one sound effects pack to rule them all 8 bit\\The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala\\Explosions\\Medium Length\\sfx_exp_medium1.wav",
+    "gainDb": -7.99,
+    "activeRmsDb": -22.0,
+    "peakDb": -14.03
+  },
+  {
+    "key": "explosion3",
+    "source": "the one sound effects pack to rule them all 8 bit\\The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala\\Explosions\\Medium Length\\sfx_exp_medium3.wav",
+    "gainDb": -7.16,
+    "activeRmsDb": -22.0,
+    "peakDb": -13.2
+  },
+  {
+    "key": "explosion4",
+    "source": "the one sound effects pack to rule them all 8 bit\\The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala\\Explosions\\Medium Length\\sfx_exp_medium4.wav",
+    "gainDb": 0.79,
+    "activeRmsDb": -22.0,
+    "peakDb": -5.25
+  },
+  {
+    "key": "explosionSmall",
+    "source": "the one sound effects pack to rule them all 8 bit\\The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala\\Explosions\\Short\\sfx_exp_short_soft1.wav",
+    "gainDb": -6.06,
+    "activeRmsDb": -22.0,
+    "peakDb": -12.1
+  },
+  {
+    "key": "levelUp",
+    "source": "the one sound effects pack to rule them all 8 bit\\The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala\\General Sounds\\Positive Sounds\\sfx_sounds_powerup2.wav",
+    "gainDb": -14.5,
+    "activeRmsDb": -22.0,
+    "peakDb": -20.5
+  },
+  {
+    "key": "logo",
+    "source": "the one sound effects pack to rule them all 8 bit\\The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala\\General Sounds\\Fanfares\\sfx_sounds_fanfare2.wav",
+    "gainDb": -5.97,
+    "activeRmsDb": -22.0,
+    "peakDb": -11.97
+  },
+  {
+    "key": "magnet",
+    "source": "the one sound effects pack to rule them all 8 bit\\The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala\\General Sounds\\Positive Sounds\\sfx_sounds_powerup4.wav",
+    "gainDb": -1.8,
+    "activeRmsDb": -22.0,
+    "peakDb": -7.8
+  },
+  {
+    "key": "pause",
+    "source": "UI_SFX_Set\\switch1.wav",
+    "gainDb": 2.45,
+    "activeRmsDb": -23.39,
+    "peakDb": -3.0
+  },
+  {
+    "key": "systemGlitch",
+    "source": "the one sound effects pack to rule them all 8 bit\\The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala\\General Sounds\\Interactions\\sfx_sounds_interaction3.wav",
+    "gainDb": -12.44,
+    "activeRmsDb": -22.0,
+    "peakDb": -18.44
+  },
+  {
+    "key": "death0",
+    "source": "the one sound effects pack to rule them all 8 bit\\The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala\\Death Screams\\Human\\sfx_deathscream_human1.wav",
+    "gainDb": 2.05,
+    "activeRmsDb": -22.0,
+    "peakDb": -4.03
+  },
+  {
+    "key": "death1",
+    "source": "the one sound effects pack to rule them all 8 bit\\The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala\\Death Screams\\Human\\sfx_deathscream_human2.wav",
+    "gainDb": 1.56,
+    "activeRmsDb": -22.0,
+    "peakDb": -4.52
+  },
+  {
+    "key": "death2",
+    "source": "the one sound effects pack to rule them all 8 bit\\The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala\\Death Screams\\Human\\sfx_deathscream_human3.wav",
+    "gainDb": -1.72,
+    "activeRmsDb": -22.0,
+    "peakDb": -7.8
+  },
+  {
+    "key": "playerHit",
+    "source": "the one sound effects pack to rule them all 8 bit\\The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala\\General Sounds\\Negative Sounds\\sfx_sounds_damage1.wav",
+    "gainDb": -3.04,
+    "activeRmsDb": -22.0,
+    "peakDb": -9.05
+  },
+  {
+    "key": "uiBack",
+    "source": "UI_SFX_Set\\click2.wav",
+    "gainDb": 13.08,
+    "activeRmsDb": -22.0,
+    "peakDb": -7.08
+  },
+  {
+    "key": "uiConfirm",
+    "source": "UI_SFX_Set\\click1.wav",
+    "gainDb": 11.04,
+    "activeRmsDb": -22.0,
+    "peakDb": -3.97
+  },
+  {
+    "key": "uiMove231",
+    "source": "UI_SFX_Set\\rollover1.wav",
+    "gainDb": 18.15,
+    "activeRmsDb": -24.05,
+    "peakDb": -3.0
+  },
+  {
+    "key": "impact231",
+    "source": "the one sound effects pack to rule them all 8 bit\\The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala\\General Sounds\\Impacts\\sfx_sounds_impact1.wav",
+    "gainDb": -10.02,
+    "activeRmsDb": -22.0,
+    "peakDb": -16.02
+  },
+  {
+    "key": "reaction231",
+    "source": "the one sound effects pack to rule them all 8 bit\\The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala\\General Sounds\\Impacts\\sfx_sounds_impact2.wav",
+    "gainDb": -13.64,
+    "activeRmsDb": -22.0,
+    "peakDb": -19.64
+  },
+  {
+    "key": "laser231",
+    "source": "the one sound effects pack to rule them all 8 bit\\The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala\\Weapons\\Lasers\\sfx_wpn_laser1.wav",
+    "gainDb": -2.78,
+    "activeRmsDb": -22.0,
+    "peakDb": -8.78
+  },
+  {
+    "key": "magic231",
+    "source": "the one sound effects pack to rule them all 8 bit\\The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala\\Weapons\\Lasers\\sfx_wpn_laser4.wav",
+    "gainDb": -9.35,
+    "activeRmsDb": -22.0,
+    "peakDb": -16.33
+  },
+  {
+    "key": "ice231",
+    "source": "the one sound effects pack to rule them all 8 bit\\The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala\\Weapons\\Lasers\\sfx_wpn_laser6.wav",
+    "gainDb": -3.5,
+    "activeRmsDb": -22.0,
+    "peakDb": -9.5
+  },
+  {
+    "key": "flame231",
+    "source": "the one sound effects pack to rule them all 8 bit\\The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala\\Explosions\\Short\\sfx_exp_short_soft3.wav",
+    "gainDb": -8.23,
+    "activeRmsDb": -22.0,
+    "peakDb": -14.27
+  },
+  {
+    "key": "melee231",
+    "source": "the one sound effects pack to rule them all 8 bit\\The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala\\Weapons\\Melee\\sfx_wpn_sword1.wav",
+    "gainDb": -11.05,
+    "activeRmsDb": -22.0,
+    "peakDb": -17.05
+  },
+  {
+    "key": "needle231",
+    "source": "the one sound effects pack to rule them all 8 bit\\The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala\\Weapons\\Melee\\sfx_wpn_dagger.wav",
+    "gainDb": -8.41,
+    "activeRmsDb": -22.0,
+    "peakDb": -14.41
+  },
+  {
+    "key": "cannon231",
+    "source": "the one sound effects pack to rule them all 8 bit\\The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala\\Weapons\\Cannon\\sfx_wpn_cannon1.wav",
+    "gainDb": -1.39,
+    "activeRmsDb": -22.0,
+    "peakDb": -7.39
+  },
+  {
+    "key": "pulse231",
+    "source": "the one sound effects pack to rule them all 8 bit\\The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala\\Weapons\\Lasers\\sfx_wpn_laser8.wav",
+    "gainDb": -9.15,
+    "activeRmsDb": -22.0,
+    "peakDb": -15.15
+  },
+  {
+    "key": "orb231",
+    "source": "the one sound effects pack to rule them all 8 bit\\The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala\\Weapons\\Lasers\\sfx_wpn_laser9.wav",
+    "gainDb": -8.04,
+    "activeRmsDb": -22.0,
+    "peakDb": -14.04
+  },
+  {
+    "key": "generic231",
+    "source": "the one sound effects pack to rule them all 8 bit\\The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala\\General Sounds\\Simple Bleeps\\sfx_sounds_Blip1.wav",
+    "gainDb": -13.09,
+    "activeRmsDb": -22.0,
+    "peakDb": -19.08
+  },
+  {
+    "key": "gem231",
+    "source": "the one sound effects pack to rule them all 8 bit\\The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala\\General Sounds\\Coins\\sfx_coin_single2.wav",
+    "gainDb": -6.55,
+    "activeRmsDb": -22.0,
+    "peakDb": -12.56
+  },
+  {
+    "key": "dash231",
+    "source": "the one sound effects pack to rule them all 8 bit\\The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala\\Movement\\Jumping and Landing\\sfx_movement_jump1.wav",
+    "gainDb": -14.72,
+    "activeRmsDb": -22.0,
+    "peakDb": -20.72
+  },
+  {
+    "key": "catMewfood230",
+    "source": "assets\\SFX\\cat_mewfood.wav",
+    "gainDb": 2.13,
+    "activeRmsDb": -22.4,
+    "peakDb": -3.0
+  },
+  {
+    "key": "catMewpurr230",
+    "source": "assets\\SFX\\cat_mewpurr.wav",
+    "gainDb": -5.15,
+    "activeRmsDb": -22.0,
+    "peakDb": -7.56
+  },
+  {
+    "key": "catSoftmew230",
+    "source": "assets\\SFX\\cat_softmew.wav",
+    "gainDb": -3.05,
+    "activeRmsDb": -22.0,
+    "peakDb": -4.49
+  }
+]
