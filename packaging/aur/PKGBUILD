@@ -11,7 +11,7 @@ license=('AGPL-3.0-or-later' 'LicenseRef-RTDink' 'OFL-1.1' 'CC0-1.0' 'CC-BY-3.0'
 # Runs on the system Electron; the app only uses long-stable APIs.
 depends=('electron' 'hicolor-icon-theme')
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('SKIP')
+sha256sums=('e8c2f1b8507bced8667cce8026513ab46a7edcdf184e107cc21ee9afdde949ca')
 
 package() {
     cd "BYTESWARM-$pkgver"
