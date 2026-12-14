@@ -167,6 +167,8 @@ async function bsCloudLinkAndAdopt(value,source='manual'){
  }catch(err){return bsCloudError(err)}finally{bsCloudBusy=false;bsCloudRenderOverlay()}
 }
 async function bsCloudSyncNow(manual=false){
+ // Same gates as a manual connect: no endpoint or an origin the cloud can't serve (desktop app://, file://) means local saves only.
+ if(bsCloudProvider&&(bsCloudProvider.isConfigured?.()===false||bsCloudProvider.isSupportedOrigin?.()===false)){if(manual)return bsCloudConnectAndSync();return false}
  if(!bsCloudProvider?.isAuthorized?.()){if(manual)return bsCloudConnectAndSync();return false}
  if(bsCloudBusy&&!manual)return false;
  let ownBusy=!bsCloudBusy;if(ownBusy)bsCloudBusy=true;bsCloudConflict=null;bsCloudRenderOverlay();
