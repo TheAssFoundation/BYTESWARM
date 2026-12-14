@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright 2026 CommanderBeef -->
+<component type="desktop-application">
+  <id>io.github.TheAssFoundation.Byteswarm</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>AGPL-3.0-or-later AND OFL-1.1 AND CC0-1.0 AND CC-BY-3.0 AND LicenseRef-RTDink=https://github.com/TheAssFoundation/BYTESWARM/blob/main/attribution/RTDINK-LICENSE.md</project_license>
+
+  <name>Byte Swarm</name>
+  <summary>Survive swarms across 20 pixel stages</summary>
+  <developer id="io.github.theassfoundation">
+    <name>CommanderBeef</name>
+  </developer>
+
+  <description>
+    <p>
+      Byte Swarm is a fast-paced pixel-art survivors-like game. Your weapons fire on their own:
+      you move, dodge and pick your upgrades while ever larger enemy swarms close in.
+    </p>
+    <ul>
+      <li>20 stages with their own environments and enemy populations</li>
+      <li>140 enemy and boss designs</li>
+      <li>Procedural environments with weather and day and night lighting</li>
+      <li>Weapons with homing shots, beams, rings and elemental effects, plus upgrades and evolutions</li>
+      <li>Playable characters and unlockable pets with their own abilities</li>
+      <li>Meta powerups, achievements and adaptive difficulty</li>
+      <li>Keyboard and gamepad controls</li>
+    </ul>
+    <p>
+      This desktop version runs fully offline and keeps your saves on your computer. It has no
+      ads, no accounts and no tracking. Cloud save and the forum need the website and are off here.
+    </p>
+  </description>
+
+  <launchable type="desktop-id">io.github.TheAssFoundation.Byteswarm.desktop</launchable>
+  <provides>
+    <binary>byteswarm</binary>
+  </provides>
+
+  <categories>
+    <category>Game</category>
+    <category>ActionGame</category>
+  </categories>
+  <keywords>
+    <keyword>survivors</keyword>
+    <keyword>bullet heaven</keyword>
+    <keyword>roguelite</keyword>
+    <keyword>arcade</keyword>
+  </keywords>
+
+  <url type="homepage">https://byteswarm.net</url>
+  <url type="bugtracker">https://github.com/TheAssFoundation/BYTESWARM/issues</url>
+  <url type="vcs-browser">https://github.com/TheAssFoundation/BYTESWARM</url>
+
+  <screenshots>
+    <screenshot type="default">
+      <caption>Fighting a bug swarm in the first stage</caption>
+      <image>https://raw.githubusercontent.com/TheAssFoundation/BYTESWARM/main/packaging/flatpak/screenshots/gameplay.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Enemies close in while the fog of war lifts</caption>
+      <image>https://raw.githubusercontent.com/TheAssFoundation/BYTESWARM/main/packaging/flatpak/screenshots/swarm.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The main menu</caption>
+      <image>https://raw.githubusercontent.com/TheAssFoundation/BYTESWARM/main/packaging/flatpak/screenshots/menu.png</image>
+    </screenshot>
+  </screenshots>
+
+  <branding>
+    <color type="primary" scheme_preference="light">#79c7bb</color>
+    <color type="primary" scheme_preference="dark">#202d32</color>
+  </branding>
+
+  <content_rating type="oars-1.1">
+    <content_attribute id="violence-cartoon">mild</content_attribute>
+    <content_attribute id="violence-fantasy">mild</content_attribute>
+  </content_rating>
+
+  <supports>
+    <control>keyboard</control>
+    <control>gamepad</control>
+  </supports>
+  <recommends>
+    <control>pointing</control>
+    <display_length compare="ge">768</display_length>
+  </recommends>
+
+  <releases>
+    <release version="0.9.292" date="2026-12-14">
+      <description>
+        <p>First Flatpak release of the offline desktop app.</p>
+      </description>
+    </release>
+  </releases>
+</component>
