@@ -88,7 +88,11 @@ The `electron/` folder wraps the game in a small Electron window that runs fully
 - **From this repository:** `cd electron && npm install && npm start`.
 - **Fullscreen:** F11 or Alt+Enter. Start with `byteswarm --fullscreen` or `--windowed` to override the remembered setting.
 
-AUR packaging lives in `packaging/aur`; `scripts/aur-publish.sh` publishes a tagged release. `scripts/flathub-manifest.sh` writes the Flathub manifest for a tagged release.
+AUR packaging lives in `packaging/aur`; `scripts/aur-publish.sh` publishes a tagged release.
+
+### Verifying releases
+
+From the first signed release on, release tags `vX.Y.Z` and the release tarball `byteswarm-X.Y.Z.tar.gz` are signed with the TheAssFoundation release key, fingerprint `<FULL_FINGERPRINT>`. The public key is [`KEYS.asc`](KEYS.asc), also at `https://github.com/TheAssFoundation.gpg` and on `keys.openpgp.org`; compare the fingerprint from two of those places. Then `gpg --import KEYS.asc`, and `git verify-tag vX.Y.Z` for a tag or `gpg --verify byteswarm-X.Y.Z.tar.gz.asc byteswarm-X.Y.Z.tar.gz` for a tarball. The AUR package checks the tarball signature when it builds. `scripts/flathub-manifest.sh` writes the Flathub manifest for a tagged release.
 
 ## Bug reports and feedback
 

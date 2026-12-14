@@ -10,8 +10,14 @@ url="https://github.com/TheAssFoundation/BYTESWARM"
 license=('AGPL-3.0-or-later' 'LicenseRef-RTDink' 'OFL-1.1' 'CC0-1.0' 'CC-BY-3.0')
 # Runs on the system Electron; the app only uses long-stable APIs.
 depends=('electron' 'hicolor-icon-theme')
-source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('e8c2f1b8507bced8667cce8026513ab46a7edcdf184e107cc21ee9afdde949ca')
+# The release tarball (git archive of the signed tag) and its detached signature, both uploaded to the GitHub
+# release by scripts/release-sign.sh. makepkg checks the .asc against validpgpkeys and refuses the build otherwise.
+_rel="$url/releases/download/v$pkgver"
+source=("$_rel/$pkgname-$pkgver.tar.gz"
+        "$_rel/$pkgname-$pkgver.tar.gz.asc")
+sha256sums=('SKIP_UNTIL_SIGNED_RELEASE'
+            'SKIP')
+validpgpkeys=('<FULL_FINGERPRINT>') # TheAssFoundation release key, see KEYS.asc
 
 package() {
     cd "BYTESWARM-$pkgver"

@@ -11,7 +11,10 @@ pkgbase = byteswarm
 	license = CC-BY-3.0
 	depends = electron
 	depends = hicolor-icon-theme
-	source = byteswarm-0.9.292.tar.gz::https://github.com/TheAssFoundation/BYTESWARM/archive/refs/tags/v0.9.292.tar.gz
-	sha256sums = e8c2f1b8507bced8667cce8026513ab46a7edcdf184e107cc21ee9afdde949ca
+	source = https://github.com/TheAssFoundation/BYTESWARM/releases/download/v0.9.292/byteswarm-0.9.292.tar.gz
+	source = https://github.com/TheAssFoundation/BYTESWARM/releases/download/v0.9.292/byteswarm-0.9.292.tar.gz.asc
+	validpgpkeys = <FULL_FINGERPRINT>
+	sha256sums = SKIP_UNTIL_SIGNED_RELEASE
+	sha256sums = SKIP
 
 pkgname = byteswarm

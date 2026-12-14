@@ -50,14 +50,17 @@ If only the packaging changes and the game doesn't, bump `pkgrel` instead of `pk
 
 ## Releasing to the AUR
 
-The package is `byteswarm`, maintained as TheAssFoundation. Its source is GitHub's archive of the tag `v<pkgver>`.
+The package is `byteswarm`, maintained as TheAssFoundation. Its source is a release tarball (`git archive` of the signed tag `v<pkgver>`) with a detached signature, both attached to the GitHub release. makepkg checks the signature against `validpgpkeys` and refuses to build otherwise.
+
+The release key belongs to the maintainer. Agents never create, read, copy or use the private key or its passphrase, and never sign anything; they use only the public fingerprint (`validpgpkeys`, `KEYS.asc`).
 
 1. Merge the version bump to `main`.
-2. Create the tag `v<pkgver>` on `main`. A GitHub release in the web UI does this.
-3. Run `scripts/aur-publish.sh` on a machine with the AUR SSH key at `~/.ssh/aur` and `makepkg` installed. It fills in `sha256sums` from the tag archive, regenerates `.SRCINFO` and pushes to `ssh://aur@aur.archlinux.org/byteswarm.git`. The script only needs `scripts/` and `packaging/aur/`, not the whole 290 MB repo.
-4. Commit the updated `PKGBUILD` and `.SRCINFO` checksum back to `main`.
+2. The maintainer creates the signed tag on `main` and pushes it: `git tag -s v<pkgver> -m "Byte Swarm <pkgver>" && git push origin v<pkgver>`. Then creates the GitHub release for that tag (web UI or `gh release create v<pkgver> --verify-tag`). A tag made in the web UI is not signed and will not pass.
+3. The maintainer runs `scripts/release-sign.sh`. It checks the tag's signature, builds `byteswarm-<pkgver>.tar.gz` from the tag, signs it (gpg asks for the passphrase) and uploads the tarball and `.asc` to the release.
+4. Run `scripts/aur-publish.sh` on a machine with the AUR SSH key at `~/.ssh/aur`, `makepkg`, and the release key imported (`gpg --import KEYS.asc`). It downloads the signed tarball, fills in its `sha256sums`, runs `makepkg --verifysource` (nothing is published if the signature fails), regenerates `.SRCINFO` and pushes to `ssh://aur@aur.archlinux.org/byteswarm.git`. The script only needs `scripts/` and `packaging/aur/`, not the whole 290 MB repo.
+5. Commit the updated `PKGBUILD` and `.SRCINFO` checksum back to `main`.
 
-To test locally before publishing, run `makepkg -si` in `packaging/aur` (this needs the tag to exist), then `byteswarm`.
+To test locally before publishing, run `makepkg -si` in `packaging/aur` after step 4 has filled in the checksum (until then the placeholder checksum makes makepkg refuse, on purpose), then `byteswarm`. A check that must fail: `GNUPGHOME="$(mktemp -d)" makepkg --verifysource -f` (the key is unknown there).
 
 Publishing to the AUR is public and uses the maintainer's key. Agents should prepare everything and leave the push to the maintainer unless told otherwise.
 
