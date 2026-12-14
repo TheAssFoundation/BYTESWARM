@@ -1,0 +1,1 @@
+vec2 bsGlitchUv(vec2 uv,float time,float amount){float band=step(.78,bsHash21(vec2(floor(uv.y*52.0),floor(time*8.0))));uv.x+=(bsHash21(vec2(floor(uv.y*52.0),floor(time*11.0)))-.5)*.022*amount*band;return uv;}

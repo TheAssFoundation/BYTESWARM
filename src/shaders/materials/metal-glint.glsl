@@ -1,0 +1,1 @@
+float bsMetalGlint(vec2 uv,float time,float lum,float sat){float stripe=1.0-smoothstep(.0,.018,abs(fract(uv.x*.72+uv.y*.48-time*.075)-.5));return stripe*smoothstep(.42,.85,lum)*(1.0-smoothstep(.20,.58,sat));}

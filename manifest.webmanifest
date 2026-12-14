@@ -1,0 +1,11 @@
+{
+  "name": "Byte Swarm",
+  "short_name": "Byte Swarm",
+  "description": "A tiny pixel survivor game.",
+  "start_url": "./BYTESWARM.html",
+  "display": "standalone",
+  "background_color": "#202d32",
+  "theme_color": "#202d32",
+  "orientation": "landscape",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
